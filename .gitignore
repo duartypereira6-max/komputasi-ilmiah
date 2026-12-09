@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+# PDF lama yang terkunci oleh pembaca lokal; bukan luaran pengumpulan.
+/laporan/laporan_lengkap.pdf
+# Data sementara dan catatan verifikasi lokal.
+/tmp/

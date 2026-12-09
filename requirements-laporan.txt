@@ -1,0 +1,4 @@
+# Tambahan opsional untuk mencetak HTML ke PDF menggunakan Microsoft Edge.
+playwright>=1.40
+pypdf>=4.0
+latex2mathml>=3.81
