@@ -10,6 +10,8 @@ Proyek Python untuk diferensiasi, integrasi, difusi panas FTCS, Monte Carlo, dan
 
 Klik **Buka di Google Colab**, lalu pilih **Runtime → Run all**. Notebook memuat kode ketiga soal, sehingga tidak memerlukan unggahan berkas `.py` lain. Untuk menyimpan perubahan pribadi, pilih **File → Save a copy in Drive**. Grafik tampil di dalam notebook dan tabel/gambar ditulis ke folder `hasil/` pada sesi Colab.
 
+Notebook disusun berdasarkan **Soal 1, Soal 2, dan Soal 3**. Setiap bagian memuat penjelasan, rumus LaTeX, substitusi angka, sel kode per tahap, dan interpretasi. Tersedia tabel luas setiap trapesium, bobot Simpson, titik Gauss, kontribusi tiga tetangga pada dua langkah FTCS, iterasi LCG, agregat sampel dan SE, serta dua langkah peluruhan setiap populasi. Notebook terbaru memiliki 29 sel Markdown dan 26 sel kode; seluruh sel kode diuji dari awal sampai akhir tanpa modul pendamping.
+
 ## Berkas pengumpulan terbaru
 
 | Komponen rubrik | Berkas | Isi |
@@ -63,6 +65,8 @@ Perintah ini membaca CSV dan gambar terbaru lalu membuat kedua HTML akhir. Rumus
 python -m pip install -r requirements-laporan.txt
 python cetak_pdf.py
 ```
+
+Untuk membangun ulang isi notebook dari modul soal dan bahan rumus yang sama dengan laporan, jalankan `python buat_notebook.py` setelah dependensi utama dan `requirements-laporan.txt` terpasang. Perintah ini menulis ulang notebook tanpa keluaran; jalankan seluruh sel atau gunakan perintah `nbconvert --execute` di atas untuk mengisinya kembali.
 
 Alternatif: buka HTML, pilih **Cetak / Simpan PDF**, A4, skala 100%, dan aktifkan grafik latar belakang. Pencetakan manual dari browser lain dapat mengubah pemisah halaman. PDF yang disertakan telah diperiksa. Skrip cetak memeriksa gambar, lebar tabel, nomor daftar isi, dan jumlah halaman laporan singkat.
 
